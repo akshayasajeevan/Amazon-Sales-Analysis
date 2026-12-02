@@ -176,6 +176,6 @@ Insights & Recommendations
 
 **Akshaya S**  
 B.Sc. Computer Science Graduate  
-Aspiring Data Analyst
+Entry-Level Data Analyst
 
 Thank you for visiting this project!
